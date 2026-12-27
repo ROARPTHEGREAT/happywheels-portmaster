@@ -1,0 +1,37 @@
+{
+  "version": 4,
+  "name": "happywheels.zip",
+  "items": [
+    "Happy Wheels.sh",
+    "happywheels/"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Happy Wheels",
+    "porter": [
+      "OpenWheels (officialmelon) + PortMaster package"
+    ],
+    "desc": "Happy Wheels powered by OpenWheels (v0.5.8), an open-source C++ reimplementation of mobile Happy Wheels featuring all 73 official campaign levels, 30 restored browser-character levels, 11 playable characters, full native controller support in menus and gameplay, and quality-of-life options.",
+    "desc_md": null,
+    "inst": "Copy the files of OpenWheels v0.5.8 for Linux x86_64 into ports/happywheels (see happywheels.md). Needs the weston_pkg_0.2.squashfs runtime, which PortMaster downloads on the first launch when online.",
+    "inst_md": null,
+    "genres": [
+      "action",
+      "arcade",
+      "racing"
+    ],
+    "image": null,
+    "rtr": false,
+    "exp": false,
+    "runtime": [
+      "weston_pkg_0.2.squashfs"
+    ],
+    "reqs": [
+      "analog_1"
+    ],
+    "arch": [
+      "aarch64"
+    ],
+    "min_glibc": "2.35"
+  }
+}

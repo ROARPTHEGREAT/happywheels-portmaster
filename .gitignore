@@ -1,0 +1,22 @@
+# never commit game files, Unity files, saves or logs
+*.apk
+*.xapk
+*.obb
+*.port
+*.dat
+*.dll
+*.exe
+*.zip
+__pycache__/
+log.txt
+log.prev.txt
+patchlog.txt
+.setup_done
+saves/
+savedata/
+port/happywheels/data/
+port/happywheels/cache/
+port/happywheels/assets/
+port/happywheels/generated/
+port/happywheels/ios/
+port/happywheels/*.tsv

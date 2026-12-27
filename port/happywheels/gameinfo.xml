@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Happy Wheels.sh</path>
+    <name>Happy Wheels</name>
+    <desc>Ragdoll physics obstacle course game powered by OpenWheels v0.5.8 (73 mobile campaign levels + 30 restored browser-character levels + 11 characters + native gamepad menu &amp; driving controls).</desc>
+    <releasedate>20150820T000000</releasedate>
+    <developer>Fancy Force / OpenWheels</developer>
+    <publisher>Fancy Force</publisher>
+    <genre>Action-Arcade</genre>
+  </game>
+</gameList>
