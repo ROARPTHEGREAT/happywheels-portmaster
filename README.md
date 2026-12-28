@@ -12,7 +12,7 @@ A [PortMaster](https://portmaster.games) port by [ROARPTHEGREAT](https://github.
 
 <a href="https://store.steampowered.com/app/4705510/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705510/acd7fedba57cc1d506f18886ae6c937f754da6c1/header.jpg" alt="Happy Wheels banner" width="460"></a>
 
-[**Download**](https://github.com/ROARPTHEGREAT/happywheels-portmaster/releases/latest) &nbsp;·&nbsp; [**Install**](#install) &nbsp;·&nbsp; [**Wiki guide**](https://github.com/ROARPTHEGREAT/ROARPTHEGREAT/wiki/Happy-Wheels) &nbsp;·&nbsp; [**Report a problem**](https://github.com/ROARPTHEGREAT/happywheels-portmaster/issues) &nbsp;·&nbsp; [**More ports**](#more-ports)
+[**Download**](https://github.com/ROARPTHEGREAT/happywheels-portmaster/releases/latest) &nbsp;·&nbsp; [**Install**](#install) &nbsp;·&nbsp; [**Wiki**](https://github.com/ROARPTHEGREAT/happywheels-portmaster/wiki) &nbsp;·&nbsp; [**Report a problem**](https://github.com/ROARPTHEGREAT/happywheels-portmaster/issues) &nbsp;·&nbsp; [**More ports**](#more-ports)
 
 </div>
 
